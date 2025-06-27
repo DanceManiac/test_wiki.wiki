@@ -1,1 +1,7 @@
-Welcome to the test_wiki wiki!
+# Документация Advanced X-Ray
+
+**Главная страница Wiki** → [Редактировать](https://github.com/ваш-репозиторий/wiki/_edit)
+
+---
+
+## 📋 Содержание
